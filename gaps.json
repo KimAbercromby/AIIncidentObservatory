@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-24T17:54:47.826Z",
+  "generated_at": "2026-12-02T02:58:02.680Z",
   "taxonomy_version": "2.1",
   "suite_baseline": "AI Governance Suite version 1.0 draft (52 artefacts, AIG-xx IDs), Playbook AIG-GOV-02",
   "export": {
-    "url": "https://pub-72b2b2fc36ec423189843747af98f80e.r2.dev/AIID_Excel_Export-20261123.xlsx",
-    "export_date": "2026-11-23",
-    "file": "AIID_Excel_Export-20261123.xlsx",
-    "sha256": "de7ab7d04498d0b1e0053af422c3f06fb132c98872eefd6464be90e5965eb99c",
-    "bytes": 2668576
+    "url": "https://pub-72b2b2fc36ec423189843747af98f80e.r2.dev/AIID_Excel_Export-20261130.xlsx",
+    "export_date": "2026-11-30",
+    "file": "AIID_Excel_Export-20261130.xlsx",
+    "sha256": "0bb0d2a19cc8ac8cfef92a2856a8ea2ed5e37c37beaf318fa42069ab84f3bebb",
+    "bytes": 2683642
   },
   "coverage": {
     "collected": [
@@ -24,13 +24,13 @@
     "statement": "This observatory reads AI Incident Database (weekly Excel export) and Curated public-sector cases (cases.json). It does not read Find Case Law (UK court judgments) (licence-required); OECD AI Incidents and Hazards Monitor (excluded); AIAAIC Repository (unverified); Database of AI Litigation (DAIL) (unverified); ICO enforcement action (covered-elsewhere). Counts describe what these sources recorded, not how often failures happen in the world. Media-sourced incidents are allegations unless an authority made a finding."
   },
   "totals": {
-    "incidents": 1832,
-    "public_sector": 199,
+    "incidents": 1844,
+    "public_sector": 200,
     "cases": 9,
     "judgments": 0,
     "judgments_public": 0,
-    "unclassified": 644,
-    "unclassified_public": 48
+    "unclassified": 655,
+    "unclassified_public": 49
   },
   "modes": [
     {
@@ -101,13 +101,13 @@
       ],
       "was_gap_in": null,
       "new_in": null,
-      "global": 215,
+      "global": 216,
       "public": 27,
       "cases": 1,
       "court": 0,
       "by_basis": {
         "mit": 0,
-        "text": 215,
+        "text": 216,
         "llm": 0
       }
     },
@@ -127,13 +127,13 @@
       ],
       "was_gap_in": null,
       "new_in": null,
-      "global": 161,
+      "global": 162,
       "public": 20,
       "cases": 4,
       "court": 0,
       "by_basis": {
         "mit": 88,
-        "text": 119,
+        "text": 120,
         "llm": 0
       }
     },
@@ -597,10 +597,10 @@
     "vendor-model-substitution"
   ],
   "remediation": {
-    "none_indicated": 1664,
-    "none_indicated_public": 177,
+    "none_indicated": 1675,
+    "none_indicated_public": 178,
     "none_indicated_share": 90.8,
-    "none_indicated_public_share": 88.9,
+    "none_indicated_public_share": 89,
     "by_type": [
       {
         "id": "withdrawn",
@@ -635,7 +635,7 @@
       {
         "id": "redress-compensation",
         "label": "Compensation or redress",
-        "indicated": 36,
+        "indicated": 37,
         "documented": 1
       },
       {
@@ -671,7 +671,7 @@
     ]
   },
   "determinations": {
-    "alleged": 1832,
+    "alleged": 1844,
     "acknowledged": 3,
     "determined": 6
   }
