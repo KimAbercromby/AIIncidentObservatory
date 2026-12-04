@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-02T02:58:02.680Z",
   "taxonomy_version": "2.1",
-  "suite_baseline": "AI Governance Suite version 1.0 draft (52 artefacts, AIG-xx IDs), Playbook AIG-GOV-02",
+  "suite_baseline": "AI Governance Suite version 1.0 draft (53 artefacts, AIG-xx IDs), Playbook AIG-GOV-02",
   "export": {
     "url": "https://pub-72b2b2fc36ec423189843747af98f80e.r2.dev/AIID_Excel_Export-20261130.xlsx",
     "export_date": "2026-11-30",
@@ -373,7 +373,7 @@
       "id": "workforce-algorithmic-management",
       "label": "AI used to monitor or manage staff",
       "coverage": "unmapped",
-      "coverage_note": "Unmapped: a search of all 52 artefacts found nothing on AI used to monitor or manage council staff. The suite governs AI as it affects residents; the council as employer is not covered.",
+      "coverage_note": "Unmapped: a search of all 53 artefacts found nothing on AI used to monitor or manage council staff. The suite governs AI as it affects residents; the council as employer is not covered.",
       "sections": [],
       "artefacts": [],
       "was_gap_in": null,
@@ -568,7 +568,7 @@
       "id": "workforce-algorithmic-management",
       "label": "AI used to monitor or manage staff",
       "coverage": "unmapped",
-      "coverage_note": "Unmapped: a search of all 52 artefacts found nothing on AI used to monitor or manage council staff. The suite governs AI as it affects residents; the council as employer is not covered.",
+      "coverage_note": "Unmapped: a search of all 53 artefacts found nothing on AI used to monitor or manage council staff. The suite governs AI as it affects residents; the council as employer is not covered.",
       "sections": [],
       "artefacts": [],
       "was_gap_in": null,
