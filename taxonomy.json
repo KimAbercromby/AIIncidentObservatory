@@ -1,6 +1,6 @@
 {
   "taxonomy_version": "2.1",
-  "suite_baseline": "AI Governance Suite version 1.0 draft (52 artefacts, AIG-xx IDs), Playbook AIG-GOV-02",
+  "suite_baseline": "AI Governance Suite version 1.0 draft (53 artefacts, AIG-xx IDs), Playbook AIG-GOV-02",
   "mapped_on": "2026-10-12",
   "mapping_basis": "Each mapping was checked against the full text of the 52-artefact suite uploaded on 11 October 2026 and updated for suite version 1.0 draft (12 October 2026 data governance links). 'mapped' means the suite contains a designed control that would have caught the failure before harm; 'partial' means the risk is named but no control or measure acts on it; 'unmapped' means no artefact addresses it. All controls are design-stage: nothing is evidenced until operated.",
   "determination_levels": {
@@ -551,7 +551,7 @@
       "new_in": "taxonomy 2.0",
       "sections": [],
       "artefacts": [],
-      "coverage_note": "Unmapped: a search of all 52 artefacts found nothing on AI used to monitor or manage council staff. The suite governs AI as it affects residents; the council as employer is not covered."
+      "coverage_note": "Unmapped: a search of all 53 artefacts found nothing on AI used to monitor or manage council staff. The suite governs AI as it affects residents; the council as employer is not covered."
     }
   ],
   "remediation_types": [
