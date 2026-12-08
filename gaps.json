@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T02:58:02.680Z",
+  "generated_at": "2026-12-08T18:44:02.558Z",
   "taxonomy_version": "2.1",
   "suite_baseline": "AI Governance Suite version 1.0 draft (53 artefacts, AIG-xx IDs), Playbook AIG-GOV-02",
   "export": {
-    "url": "https://pub-72b2b2fc36ec423189843747af98f80e.r2.dev/AIID_Excel_Export-20261130.xlsx",
-    "export_date": "2026-11-30",
-    "file": "AIID_Excel_Export-20261130.xlsx",
-    "sha256": "0bb0d2a19cc8ac8cfef92a2856a8ea2ed5e37c37beaf318fa42069ab84f3bebb",
-    "bytes": 2683642
+    "url": "https://pub-72b2b2fc36ec423189843747af98f80e.r2.dev/AIID_Excel_Export-20261207.xlsx",
+    "export_date": "2026-12-07",
+    "file": "AIID_Excel_Export-20261207.xlsx",
+    "sha256": "85f1861da51b35a687defdc941d311b7d654a5e03012e212beb30554779190d6",
+    "bytes": 2681478
   },
   "coverage": {
     "collected": [
@@ -24,13 +24,13 @@
     "statement": "This observatory reads AI Incident Database (weekly Excel export) and Curated public-sector cases (cases.json). It does not read Find Case Law (UK court judgments) (licence-required); OECD AI Incidents and Hazards Monitor (excluded); AIAAIC Repository (unverified); Database of AI Litigation (DAIL) (unverified); ICO enforcement action (covered-elsewhere). Counts describe what these sources recorded, not how often failures happen in the world. Media-sourced incidents are allegations unless an authority made a finding."
   },
   "totals": {
-    "incidents": 1844,
-    "public_sector": 200,
+    "incidents": 1867,
+    "public_sector": 204,
     "cases": 9,
     "judgments": 0,
     "judgments_public": 0,
-    "unclassified": 655,
-    "unclassified_public": 49
+    "unclassified": 578,
+    "unclassified_public": 35
   },
   "modes": [
     {
@@ -49,12 +49,12 @@
       ],
       "was_gap_in": null,
       "new_in": null,
-      "global": 344,
-      "public": 59,
+      "global": 429,
+      "public": 68,
       "cases": 0,
       "court": 0,
       "by_basis": {
-        "mit": 305,
+        "mit": 387,
         "text": 75,
         "llm": 0
       }
@@ -76,13 +76,13 @@
       ],
       "was_gap_in": null,
       "new_in": null,
-      "global": 170,
-      "public": 49,
+      "global": 186,
+      "public": 55,
       "cases": 4,
       "court": 0,
       "by_basis": {
-        "mit": 152,
-        "text": 69,
+        "mit": 171,
+        "text": 70,
         "llm": 0
       }
     },
@@ -101,13 +101,13 @@
       ],
       "was_gap_in": null,
       "new_in": null,
-      "global": 216,
+      "global": 219,
       "public": 27,
       "cases": 1,
       "court": 0,
       "by_basis": {
         "mit": 0,
-        "text": 216,
+        "text": 219,
         "llm": 0
       }
     },
@@ -127,13 +127,13 @@
       ],
       "was_gap_in": null,
       "new_in": null,
-      "global": 162,
-      "public": 20,
+      "global": 167,
+      "public": 23,
       "cases": 4,
       "court": 0,
       "by_basis": {
-        "mit": 88,
-        "text": 120,
+        "mit": 93,
+        "text": 121,
         "llm": 0
       }
     },
@@ -151,37 +151,13 @@
       ],
       "was_gap_in": null,
       "new_in": null,
-      "global": 304,
-      "public": 16,
+      "global": 293,
+      "public": 18,
       "cases": 1,
       "court": 0,
       "by_basis": {
-        "mit": 196,
+        "mit": 180,
         "text": 185,
-        "llm": 0
-      }
-    },
-    {
-      "id": "security-compromise",
-      "label": "Security compromise of or through the AI",
-      "coverage": "mapped",
-      "coverage_note": "Security Review Checklist including agent threats; logging and incident detection controls.",
-      "sections": [
-        "4.3.4",
-        "4.7.12"
-      ],
-      "artefacts": [
-        "AIG-ASS-11"
-      ],
-      "was_gap_in": null,
-      "new_in": null,
-      "global": 89,
-      "public": 8,
-      "cases": 0,
-      "court": 0,
-      "by_basis": {
-        "mit": 39,
-        "text": 65,
         "llm": 0
       }
     },
@@ -201,13 +177,62 @@
       ],
       "was_gap_in": null,
       "new_in": null,
-      "global": 15,
+      "global": 18,
+      "public": 9,
+      "cases": 1,
+      "court": 0,
+      "by_basis": {
+        "mit": 8,
+        "text": 13,
+        "llm": 0
+      }
+    },
+    {
+      "id": "automation-bias",
+      "label": "Automation bias and over-reliance",
+      "coverage": "mapped",
+      "coverage_note": "Human oversight controls and the human accountability principles.",
+      "sections": [
+        "4.3.8",
+        "4.7.7",
+        "7.2.2"
+      ],
+      "artefacts": [
+        "AIG-GOV-02"
+      ],
+      "was_gap_in": null,
+      "new_in": null,
+      "global": 71,
       "public": 8,
       "cases": 1,
       "court": 0,
       "by_basis": {
-        "mit": 5,
-        "text": 13,
+        "mit": 67,
+        "text": 4,
+        "llm": 0
+      }
+    },
+    {
+      "id": "security-compromise",
+      "label": "Security compromise of or through the AI",
+      "coverage": "mapped",
+      "coverage_note": "Security Review Checklist including agent threats; logging and incident detection controls.",
+      "sections": [
+        "4.3.4",
+        "4.7.12"
+      ],
+      "artefacts": [
+        "AIG-ASS-11"
+      ],
+      "was_gap_in": null,
+      "new_in": null,
+      "global": 112,
+      "public": 6,
+      "cases": 0,
+      "court": 0,
+      "by_basis": {
+        "mit": 70,
+        "text": 65,
         "llm": 0
       }
     },
@@ -226,12 +251,12 @@
       ],
       "was_gap_in": null,
       "new_in": null,
-      "global": 13,
-      "public": 4,
+      "global": 15,
+      "public": 5,
       "cases": 2,
       "court": 0,
       "by_basis": {
-        "mit": 4,
+        "mit": 8,
         "text": 9,
         "llm": 0
       }
@@ -252,38 +277,40 @@
       ],
       "was_gap_in": null,
       "new_in": null,
-      "global": 44,
+      "global": 49,
       "public": 2,
       "cases": 0,
       "court": 0,
       "by_basis": {
-        "mit": 3,
-        "text": 42,
+        "mit": 23,
+        "text": 43,
         "llm": 0
       }
     },
     {
-      "id": "automation-bias",
-      "label": "Automation bias and over-reliance",
+      "id": "shadow-ai",
+      "label": "Unregistered or unauthorised use (shadow AI)",
       "coverage": "mapped",
-      "coverage_note": "Human oversight controls and the human accountability principles.",
+      "coverage_note": "Staff Guide, low-friction disclosure, retrospective intake and the AI Register.",
       "sections": [
-        "4.3.8",
-        "4.7.7",
-        "7.2.2"
+        "2.4",
+        "5.4.2",
+        "3.8"
       ],
       "artefacts": [
-        "AIG-GOV-02"
+        "AIG-INV-01",
+        "AIG-INV-02",
+        "AIG-INV-04"
       ],
       "was_gap_in": null,
       "new_in": null,
-      "global": 42,
+      "global": 27,
       "public": 2,
-      "cases": 1,
+      "cases": 0,
       "court": 0,
       "by_basis": {
-        "mit": 38,
-        "text": 4,
+        "mit": 0,
+        "text": 27,
         "llm": 0
       }
     },
@@ -317,29 +344,28 @@
       }
     },
     {
-      "id": "shadow-ai",
-      "label": "Unregistered or unauthorised use (shadow AI)",
+      "id": "accountability-vacuum",
+      "label": "No accountable owner",
       "coverage": "mapped",
-      "coverage_note": "Staff Guide, low-friction disclosure, retrospective intake and the AI Register.",
+      "coverage_note": "Named Service Owner per AIR-ID, Terms of Reference and the Governance Decision Record.",
       "sections": [
-        "2.4",
-        "5.4.2",
-        "3.8"
+        "3.5",
+        "4.3.9"
       ],
       "artefacts": [
-        "AIG-INV-01",
-        "AIG-INV-02",
-        "AIG-INV-04"
+        "AIG-GOV-06",
+        "AIG-INV-04",
+        "AIG-DEC-03"
       ],
       "was_gap_in": null,
       "new_in": null,
-      "global": 24,
-      "public": 0,
+      "global": 2,
+      "public": 1,
       "cases": 0,
       "court": 0,
       "by_basis": {
-        "mit": 0,
-        "text": 24,
+        "mit": 2,
+        "text": 0,
         "llm": 0
       }
     },
@@ -385,32 +411,6 @@
       "by_basis": {
         "mit": 0,
         "text": 4,
-        "llm": 0
-      }
-    },
-    {
-      "id": "accountability-vacuum",
-      "label": "No accountable owner",
-      "coverage": "mapped",
-      "coverage_note": "Named Service Owner per AIR-ID, Terms of Reference and the Governance Decision Record.",
-      "sections": [
-        "3.5",
-        "4.3.9"
-      ],
-      "artefacts": [
-        "AIG-GOV-06",
-        "AIG-INV-04",
-        "AIG-DEC-03"
-      ],
-      "was_gap_in": null,
-      "new_in": null,
-      "global": 3,
-      "public": 0,
-      "cases": 0,
-      "court": 0,
-      "by_basis": {
-        "mit": 3,
-        "text": 0,
         "llm": 0
       }
     },
@@ -597,10 +597,10 @@
     "vendor-model-substitution"
   ],
   "remediation": {
-    "none_indicated": 1675,
-    "none_indicated_public": 178,
-    "none_indicated_share": 90.8,
-    "none_indicated_public_share": 89,
+    "none_indicated": 1692,
+    "none_indicated_public": 182,
+    "none_indicated_share": 90.6,
+    "none_indicated_public_share": 89.2,
     "by_type": [
       {
         "id": "withdrawn",
@@ -611,13 +611,13 @@
       {
         "id": "suspended",
         "label": "Suspended or paused",
-        "indicated": 28,
+        "indicated": 29,
         "documented": 1
       },
       {
         "id": "fixed",
         "label": "Fixed or retrained",
-        "indicated": 6,
+        "indicated": 7,
         "documented": 1
       },
       {
@@ -647,7 +647,7 @@
       {
         "id": "regulatory-enforcement",
         "label": "Regulatory enforcement",
-        "indicated": 22,
+        "indicated": 24,
         "documented": 2
       },
       {
@@ -665,13 +665,13 @@
       {
         "id": "transparency-disclosure",
         "label": "Transparency or disclosure",
-        "indicated": 14,
+        "indicated": 16,
         "documented": 1
       }
     ]
   },
   "determinations": {
-    "alleged": 1844,
+    "alleged": 1867,
     "acknowledged": 3,
     "determined": 6
   }

@@ -122,6 +122,17 @@
         "workforce-algorithmic-management"
       ],
       "note": "12 new incidents."
+    },
+    {
+      "at": "2026-12-08T18:44:02.558Z",
+      "collect": "collected",
+      "export_file": "AIID_Excel_Export-20261207.xlsx",
+      "incidents": 1867,
+      "new_incidents": 23,
+      "gaps_observed": [
+        "workforce-algorithmic-management"
+      ],
+      "note": "23 new incidents."
     }
   ]
 }

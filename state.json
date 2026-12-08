@@ -1,16 +1,16 @@
 {
   "last_export": {
-    "url": "https://pub-72b2b2fc36ec423189843747af98f80e.r2.dev/AIID_Excel_Export-20261130.xlsx",
-    "export_date": "2026-11-30",
-    "file": "AIID_Excel_Export-20261130.xlsx",
-    "sha256": "0bb0d2a19cc8ac8cfef92a2856a8ea2ed5e37c37beaf318fa42069ab84f3bebb",
-    "bytes": 2683642
+    "url": "https://pub-72b2b2fc36ec423189843747af98f80e.r2.dev/AIID_Excel_Export-20261207.xlsx",
+    "export_date": "2026-12-07",
+    "file": "AIID_Excel_Export-20261207.xlsx",
+    "sha256": "85f1861da51b35a687defdc941d311b7d654a5e03012e212beb30554779190d6",
+    "bytes": 2681478
   },
   "last_run": {
-    "at": "2026-12-02T02:58:02.534Z",
+    "at": "2026-12-08T18:44:02.398Z",
     "status": "collected",
-    "incidents": 1844,
-    "new_incidents": 12,
+    "incidents": 1867,
+    "new_incidents": 23,
     "baseline": false
   }
 }
