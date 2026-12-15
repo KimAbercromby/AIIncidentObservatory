@@ -37,11 +37,11 @@ test('taxonomy: ids unique, every mode has coverage status and every mapped mode
   }
 });
 
-test('taxonomy: the three July gaps now closed are recorded as such, two remain partial, one new unmapped', () => {
+test('taxonomy: the three July gaps now closed are recorded as such, three are partial (staff monitoring since the 4.3.14 workforce mapping)', () => {
   const by = Object.fromEntries(tax.failure_modes.map((m) => [m.id, m]));
   for (const id of ['vendor-model-substitution', 'downstream-reuse', 'redress-failure']) { assert.equal(by[id].coverage, 'mapped'); assert.ok(by[id].was_gap_in); }
-  for (const id of ['deskilling', 'cumulative-population-harm']) assert.equal(by[id].coverage, 'partial');
-  assert.equal(by['workforce-algorithmic-management'].coverage, 'unmapped');
+  for (const id of ['deskilling', 'cumulative-population-harm', 'workforce-algorithmic-management']) assert.equal(by[id].coverage, 'partial');
+  assert.ok(by['workforce-algorithmic-management'].sections.includes('4.3.14'));
 });
 
 test('cases: every case has sources, valid ids and an honest determination level', () => {
