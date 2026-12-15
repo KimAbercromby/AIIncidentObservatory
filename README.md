@@ -39,7 +39,7 @@ The July taxonomy left five failure modes deliberately unmapped so the gap analy
 | No route to challenge or redress | unmapped | **mapped** | AIG-OPS-04 Contestability and Redress Control. |
 | Deskilling and lost fallback | unmapped | **partial** | §4.3.13 names degraded manual fallback as a risk, but nothing measures whether staff can still do the work unaided. |
 | Cumulative harm to the same people | unmapped | **partial** | §4.5.8 portfolio view tracks council-side concentration risk, not the combined burden on the same residents. |
-| AI used to monitor or manage staff | (not in July) | **unmapped** | New. No artefact addresses AI used on council staff as employees. |
+| AI used to monitor or manage staff | (not in July) | **partial** | §4.3.14 names more intensive monitoring of staff as a workforce risk indicator, the Responsible AI Assessment (AIG-ASS-04) records workforce effects and the AI Policy Statement (AIG-GOV-05) covers monitoring of staff in HR policy, but no control acts specifically on AI used to monitor or manage staff. |
 
 Controls are design-stage. A mapping says a control exists on paper, not that it works.
 

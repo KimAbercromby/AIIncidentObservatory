@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:44:02.558Z",
+  "generated_at": "2026-12-15T06:46:01.786Z",
   "taxonomy_version": "2.1",
   "suite_baseline": "AI Governance Suite version 1.0 draft (53 artefacts, AIG-xx IDs), Playbook AIG-GOV-02",
   "export": {
@@ -398,10 +398,15 @@
     {
       "id": "workforce-algorithmic-management",
       "label": "AI used to monitor or manage staff",
-      "coverage": "unmapped",
-      "coverage_note": "Unmapped: a search of all 53 artefacts found nothing on AI used to monitor or manage council staff. The suite governs AI as it affects residents; the council as employer is not covered.",
-      "sections": [],
-      "artefacts": [],
+      "coverage": "partial",
+      "coverage_note": "Partial: §4.3.14 treats council staff as people affected by AI and names new or more intensive monitoring of staff work or performance as a key risk indicator; the Responsible AI Assessment's economic effects row records workforce changes and consultation with staff and recognised trade unions; the AI Policy Statement says HR policies cover monitoring of staff. No escalation trigger or control acts specifically on AI used to monitor or manage staff.",
+      "sections": [
+        "4.3.14"
+      ],
+      "artefacts": [
+        "AIG-ASS-04",
+        "AIG-GOV-05"
+      ],
       "was_gap_in": null,
       "new_in": "taxonomy 2.0",
       "global": 4,
@@ -518,13 +523,15 @@
       "id": "deskilling",
       "label": "Deskilling and lost fallback capability",
       "coverage": "partial",
-      "coverage_note": "Partial: §4.3.13 names degraded manual fallback as a risk and the Rollout Plan records a fallback, but nothing measures whether staff can still do the work unaided. AIMS-10 measure M-10 covers AIMS role competence only.",
+      "coverage_note": "Partial: §4.3.13 names degraded manual fallback as a risk, §4.3.14 names deskilling as a workforce risk indicator, the Rollout Plan records a fallback and the Responsible AI Assessment records role change and deskilling, but nothing measures whether staff can still do the work unaided. AIMS-10 measure M-10 covers AIMS role competence only.",
       "sections": [
         "4.3.13",
-        "4.3.8"
+        "4.3.8",
+        "4.3.14"
       ],
       "artefacts": [
-        "AIG-OPS-01"
+        "AIG-OPS-01",
+        "AIG-ASS-04"
       ],
       "was_gap_in": null,
       "new_in": null,
@@ -542,13 +549,14 @@
       "id": "cumulative-population-harm",
       "label": "Cumulative harm to the same people",
       "coverage": "partial",
-      "coverage_note": "Partial: the portfolio view (§4.5.8, Capabilities and System Map, measure M-16) tracks risk concentration on the council's side, such as supplier dependency. It does not look across systems at whether the same residents or communities are carrying the combined burden.",
+      "coverage_note": "Partial: the portfolio view (§4.5.8, Capabilities and System Map, measure M-16) tracks risk concentration on the council's side, such as supplier dependency, and the Responsible AI Assessment's community cohesion row reviews place-based effects of each use. Nothing looks across systems at whether the same residents or communities are carrying the combined burden.",
       "sections": [
         "4.5.8"
       ],
       "artefacts": [
         "AIG-INV-05",
-        "AIG-AIMS-10"
+        "AIG-AIMS-10",
+        "AIG-ASS-04"
       ],
       "was_gap_in": null,
       "new_in": null,
@@ -567,10 +575,15 @@
     {
       "id": "workforce-algorithmic-management",
       "label": "AI used to monitor or manage staff",
-      "coverage": "unmapped",
-      "coverage_note": "Unmapped: a search of all 53 artefacts found nothing on AI used to monitor or manage council staff. The suite governs AI as it affects residents; the council as employer is not covered.",
-      "sections": [],
-      "artefacts": [],
+      "coverage": "partial",
+      "coverage_note": "Partial: §4.3.14 treats council staff as people affected by AI and names new or more intensive monitoring of staff work or performance as a key risk indicator; the Responsible AI Assessment's economic effects row records workforce changes and consultation with staff and recognised trade unions; the AI Policy Statement says HR policies cover monitoring of staff. No escalation trigger or control acts specifically on AI used to monitor or manage staff.",
+      "sections": [
+        "4.3.14"
+      ],
+      "artefacts": [
+        "AIG-ASS-04",
+        "AIG-GOV-05"
+      ],
       "was_gap_in": null,
       "new_in": "taxonomy 2.0",
       "global": 4,
